@@ -8,19 +8,19 @@ const EN = {
   shubhVivah: "Shubh Vivah",
   grace: "With the infinite grace of God<br>and the blessings of our elders",
   invite: "we cordially invite you and your family",
-  groom: "Vishwa", groomAlt: "",
+  groom: "Vishwajeet", groomAlt: "",
   weds: "weds",
-  bride: "Mamun", brideAlt: "",
+  bride: "Chandrika", brideAlt: "",
   shlok1: "Mangalam Bhagavan Vishnuh, Mangalam Garudadhwajah.",
   shlok2: "Mangalam Pundarikakshah, Mangalaya Tano Harih.",
   date: "🗓️ 27 January 2027 · Wednesday",
   devLine: "Life was written in code,<br>now it will <b>compile</b> with love 💻❤️",
-  famBrideName: "Mamun", famBrideDO: "D/O –",
+  famBrideName: "Chandrika", famBrideDO: "D/O –",
   famBrideParents: "Mrs. Jaminibala Das<br>Mr. Dibyendu Giri",
-  famGroomName: "Vishwa", famGroomSO: "S/O –",
+  famGroomName: "Vishwajeet", famGroomSO: "S/O –",
   famGroomParents: "Mrs. Ramsomari Devi<br>Mr. Siddhinath Choudhary",
-  poem1:"Like gentle moonlight, <b>Mamun</b> has come,",
-  poem2: "bringing a new glow to <b>Vishwa</b>'s life;",
+  poem1:"Like gentle moonlight, <b>Chandrika</b> has come,",
+  poem2: "bringing a new glow to <b>Vishwajeet</b>'s life;",
   poem3: "seven vows will bind them for seven lifetimes —",
   poem4: "do come and bless the new husband & wife ||",
   events: "Wedding Ceremonies",
@@ -49,9 +49,9 @@ const OD = {
   shubhVivah: "ଶୁଭ ବିବାହ",
   grace: "ଭଗବାନଙ୍କ ଅସୀମ କୃପା ଏବଂ<br>ବଡ଼ମାନଙ୍କ ଆଶୀର୍ବାଦରେ",
   invite: "ଆପଣଙ୍କୁ ସପରିବାର ସାଦର ନିମନ୍ତ୍ରଣ କରୁଛୁ",
-  groom: "ବିଶ୍ୱା", groomAlt: "Vishwa",
+  groom: "ବିଶ୍ୱା", groomAlt: "Vishwajeet",
   weds: "ସଙ୍ଗେ",
-  bride: "ମାମୁନ", brideAlt: "Mamun",
+  bride: "ମାମୁନ", brideAlt: "Chandrika",
   date: "🗓️ 27 ଜାନୁଆରୀ 2027 · ବୁଧବାର",
   devLine: "କୋଡ୍‌ରେ ଲେଖା ହୋଇଥିଲା ଜୀବନ,<br>ଏବେ ପ୍ରେମରେ <b>compile</b> ହେବ 💻❤️",
   poem1: "ଚାଂଦର ଜ୍ୟୋତ୍ସ୍ନା ପରି <b>ମାମୁନ</b> ଆସିଛନ୍ତି,",
@@ -442,7 +442,7 @@ document.getElementById("shareBtn").addEventListener("click", async e => {
   const url = location.href.split("?")[0];
   const msg = T(
     "🙏 ଶୁଭ ବିବାହ ନିମନ୍ତ୍ରଣ 🙏\n\n" +
-    "💍 ବିଶ୍ୱା ସଙ୍ଗେ ମାମୁନ (Vishwa & Mamun)\n" +
+    "💍 ବିଶ୍ୱା ସଙ୍ଗେ ମାମୁନ (Vishwajeet & Chandrika)\n" +
     "🗓️ ଶୁଭ ବିବାହ: 27.01.2027 (ବୁଧବାର)\n" +
     "📍 ବଳଦେବ ନୂଆପଢ଼ି, ବାଲେଶ୍ୱର, ଓଡ଼ିଶା\n\n" +
     "🍽️ ଭୋଜି: 27.01.2027 (ବୁଧବାର), ସନ୍ଧ୍ୟା 7 ଟାରୁ\n" +
@@ -450,7 +450,7 @@ document.getElementById("shareBtn").addEventListener("click", async e => {
     "ପ୍ରେରକ: ଜାମିନୀବାଳା ଦାସ\n\n" +
     "▶ ଭିଡିଓ ନିମନ୍ତ୍ରଣ ଦେଖନ୍ତୁ:",
     "🙏 Wedding Invitation 🙏\n\n" +
-    "💍 Vishwa weds Mamun\n" +
+    "💍 Vishwajeet weds Chandrika\n" +
     "🗓️ Wedding: 27.01.2027 (Wednesday)\n" +
     "📍 Baladev Nuapadhi, Balasore, Odisha\n\n" +
     "🍽️ Dinner: 27.01.2027 (Wednesday), from 7 PM\n" +
@@ -459,7 +459,7 @@ document.getElementById("shareBtn").addEventListener("click", async e => {
     "▶ Watch the video invitation:");
   const shareUrl = lang === "en" ? url + "?lang=en" : url;
   if (navigator.share) {
-    try { await navigator.share({ title: T("ଶୁଭ ବିବାହ - ବିଶ୍ୱା ସଙ୍ଗେ ମାମୁନ", "Vishwa weds Mamun"), text: msg, url: shareUrl }); } catch (err) {}
+    try { await navigator.share({ title: T("ଶୁଭ ବିବାହ - ବିଶ୍ୱା ସଙ୍ଗେ ମାମୁନ", "Vishwajeet weds Chandrika"), text: msg, url: shareUrl }); } catch (err) {}
     return;
   }
   // Computer par: message + link copy ho jayega
